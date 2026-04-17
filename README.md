@@ -4,7 +4,7 @@ A complete production-grade ELT (Extract, Load, Transform) pipeline that demonst
 
 ## 🚀 Project Overview
 
-This project transforms raw e-commerce data from Snowflake's TPC-H benchmark dataset into clean, analytics-ready business insights. The pipeline processes **1.5 million orders** with **$229 billion** in sales volume, demonstrating real-world data engineering capabilities.
+**Built by Sara Flakes** - This project transforms raw e-commerce data from Snowflake's TPC-H benchmark dataset into clean, analytics-ready business insights. The pipeline processes **1.5 million orders** with **$229 billion** in sales volume, demonstrating real-world data engineering capabilities and hands-on expertise in modern data engineering practices.
 
 ## 🏗️ Architecture
 

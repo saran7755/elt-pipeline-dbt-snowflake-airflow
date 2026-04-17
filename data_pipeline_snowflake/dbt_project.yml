@@ -38,4 +38,8 @@ models:
     marts:
       +materialized: table
       snowflake_warehouse: dbt_wh
+    # New analytics dimensions
+    dimensions:
+      +materialized: table
+      snowflake_warehouse: dbt_wh
 
